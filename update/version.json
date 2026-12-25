@@ -1,9 +1,9 @@
 {
-  "version": "0.4.81",
-  "versionCode": 87,
-  "file": "EverMine-0.4.81.apk",
-  "size": 25994872,
-  "sha256": "2e49bd34c1a944f10353354af5745a24b2b450afbc6133b8da4cf4cdee9a7cd6",
+  "version": "0.4.82",
+  "versionCode": 88,
+  "file": "EverMine-0.4.82.apk",
+  "size": 29132659,
+  "sha256": "e6705c4d6b571e856c47029527bf7af10e3d62e861c84dcbbb429ac3be82e789",
   "chunkSize": 524288,
   "chunks": [
     "update/apk.part00",
@@ -55,7 +55,13 @@
     "update/apk.part46",
     "update/apk.part47",
     "update/apk.part48",
-    "update/apk.part49"
+    "update/apk.part49",
+    "update/apk.part50",
+    "update/apk.part51",
+    "update/apk.part52",
+    "update/apk.part53",
+    "update/apk.part54",
+    "update/apk.part55"
   ],
-  "notes": "Chunked private-GitHub updater"
+  "notes": "Daily: no auto-potions, missing mission fixes, faster claims; Settings GitHub fields removed; exact in-game profile picture"
 }
