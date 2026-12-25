@@ -1,9 +1,9 @@
 {
-  "version": "0.4.86",
-  "versionCode": 92,
-  "file": "EverMine-0.4.86.apk",
-  "size": 29136755,
-  "sha256": "c86edbc990219bcced2347ce30bc24749c64d714f321f8335a06f3312e725274",
+  "version": "0.4.87",
+  "versionCode": 93,
+  "file": "EverMine-0.4.87.apk",
+  "size": 29140851,
+  "sha256": "9e5d8dc5d85af9998bb7d364aca706a479061a5d76b6a597f616ee4a13cab18a",
   "chunkSize": 524288,
   "chunks": [
     "update/apk.part00",
@@ -63,5 +63,5 @@
     "update/apk.part54",
     "update/apk.part55"
   ],
-  "notes": "Bot buttons fixed 50% size in 9:16 layout"
+  "notes": "Fixed 9:16 buttons 50% + Drive updater"
 }
