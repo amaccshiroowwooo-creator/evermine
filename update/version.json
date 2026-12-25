@@ -1,9 +1,9 @@
 {
-  "version": "0.4.82",
-  "versionCode": 88,
-  "file": "EverMine-0.4.82.apk",
-  "size": 29132659,
-  "sha256": "e6705c4d6b571e856c47029527bf7af10e3d62e861c84dcbbb429ac3be82e789",
+  "version": "0.4.83",
+  "versionCode": 89,
+  "file": "EverMine-0.4.83.apk",
+  "size": 29136755,
+  "sha256": "54e84a2a729d7c6949f0dc0caf910a4af1be55ab8690ca919159078e9119eae2",
   "chunkSize": 524288,
   "chunks": [
     "update/apk.part00",
@@ -63,5 +63,5 @@
     "update/apk.part54",
     "update/apk.part55"
   ],
-  "notes": "Daily: no auto-potions, missing mission fixes, faster claims; Settings GitHub fields removed; exact in-game profile picture"
+  "notes": "Daily tower boss lineup fix"
 }
