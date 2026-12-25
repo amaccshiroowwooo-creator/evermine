@@ -1,9 +1,9 @@
 {
-  "version": "0.4.85",
-  "versionCode": 91,
-  "file": "EverMine-0.4.85.apk",
+  "version": "0.4.86",
+  "versionCode": 92,
+  "file": "EverMine-0.4.86.apk",
   "size": 29136755,
-  "sha256": "63903c3157efffad7d4830207b92a60de8e7a957dddcab034fd40ee84aeb301c",
+  "sha256": "c86edbc990219bcced2347ce30bc24749c64d714f321f8335a06f3312e725274",
   "chunkSize": 524288,
   "chunks": [
     "update/apk.part00",
@@ -63,5 +63,5 @@
     "update/apk.part54",
     "update/apk.part55"
   ],
-  "notes": "Please contact the mod wording"
+  "notes": "Bot buttons fixed 50% size in 9:16 layout"
 }
