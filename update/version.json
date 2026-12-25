@@ -1,9 +1,9 @@
 {
-  "version": "0.4.84",
-  "versionCode": 90,
-  "file": "EverMine-0.4.84.apk",
+  "version": "0.4.85",
+  "versionCode": 91,
+  "file": "EverMine-0.4.85.apk",
   "size": 29136755,
-  "sha256": "e49846c48fd7db8920cd4cfb516524a5547435ff93d20c9ad2611a0189b71614",
+  "sha256": "63903c3157efffad7d4830207b92a60de8e7a957dddcab034fd40ee84aeb301c",
   "chunkSize": 524288,
   "chunks": [
     "update/apk.part00",
@@ -63,5 +63,5 @@
     "update/apk.part54",
     "update/apk.part55"
   ],
-  "notes": "Updater fix: raw GitHub URLs, no more 403 rate limit"
+  "notes": "Please contact the mod wording"
 }
