@@ -1,9 +1,9 @@
 {
-  "version": "0.4.87",
-  "versionCode": 93,
-  "file": "EverMine-0.4.87.apk",
+  "version": "0.4.88",
+  "versionCode": 94,
+  "file": "EverMine-0.4.88.apk",
   "size": 29140851,
-  "sha256": "9e5d8dc5d85af9998bb7d364aca706a479061a5d76b6a597f616ee4a13cab18a",
+  "sha256": "8840c9de0637d9118d955cc934949393436d9ce8c6dddf75eac3e5f27d4757ec",
   "chunkSize": 524288,
   "chunks": [
     "update/apk.part00",
@@ -63,5 +63,5 @@
     "update/apk.part54",
     "update/apk.part55"
   ],
-  "notes": "Fixed 9:16 buttons 50% + Drive updater"
+  "notes": "Entire UI fixed 9:16 column centered"
 }
